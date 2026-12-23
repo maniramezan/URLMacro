@@ -1,6 +1,6 @@
 import Foundation
-import SwiftMacroTestCommons
 import SwiftSyntaxMacros
+import SwiftTestCommonsMacros
 import Testing
 import URLMacro
 
