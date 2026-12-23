@@ -12,7 +12,9 @@ let package = Package(
     .library(name: "URLMacro", targets: ["URLMacro"])
   ],
   dependencies: [
-    .package(url: "https://github.com/maniramezan/SwiftMacroTestCommons.git", from: "0.2.0"),
+    .package(
+      url: "https://github.com/maniramezan/SwiftTestCommonsMacros.git",
+      .upToNextMinor(from: "0.3.0")),
     .package(url: "https://github.com/swiftlang/swift-syntax", "600.0.0"..<"700.0.0"),
     .package(url: "https://github.com/swiftlang/swift-format", "600.0.0"..<"700.0.0"),
   ],
@@ -33,7 +35,7 @@ let package = Package(
       dependencies: [
         "URLMacro",
         "URLMacroMacros",
-        .product(name: "SwiftMacroTestCommons", package: "SwiftMacroTestCommons"),
+        .product(name: "SwiftTestCommonsMacros", package: "SwiftTestCommonsMacros"),
       ]
     ),
   ],
